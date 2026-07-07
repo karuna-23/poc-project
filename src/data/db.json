@@ -1,0 +1,24 @@
+{
+  
+  "students": [
+    {
+      "id": "1",
+      "studentId": "STU-2026-001",
+      "name": "Ananya Rajaraman",
+      "email": "ananya@college.edu",
+      "department": "Computer Science",
+      "year": "3rd Year",
+      "status": "Active"
+    },
+    {
+      "id": "2",
+      "studentId": "STU-2026-002",
+      "name": "Karthik",
+      "email": "karthik@college.edu",
+      "department": "Civil",
+      "year": "4th Year",
+      "status": "Inactive"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
